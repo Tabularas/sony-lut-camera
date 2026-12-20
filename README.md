@@ -1,3 +1,8 @@
+> **English build (this fork):** English interface by default with a language choice on the first start,
+> a Lightroom/Photoshop XMP sidecar with the LUT next to every RAW in +RAW mode, and a loading card with progress.
+> Download the APK from [Releases](https://github.com/Tabularas/sony-lut-camera/releases/latest) ·
+> [English README](README_EN.md) · [User guide](docs/USER_GUIDE_EN.md) · Original project: [EnglandLobster/sony-lut-camera](https://github.com/EnglandLobster/sony-lut-camera)
+
 <div align="center">
 
 **简体中文** | [English](README_EN.md)
