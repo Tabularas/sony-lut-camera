@@ -15,7 +15,7 @@
 
 **24 款 Sony 机型实测可用**：α7 / α7 II 系列、A5000–A6500、RX100 III–V、RX10 II / III、RX1R II、HX / WX。[查看支持机型](#支持机型)
 
-[![最新正式版](https://img.shields.io/github/v/release/EnglandLobster/sony-lut-camera?label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88&color=d4a24c)](https://github.com/EnglandLobster/sony-lut-camera/releases)
+[![最新正式版](https://img.shields.io/github/v/release/EnglandLobster/sony-lut-camera?label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88&color=d4a24c)](https://github.com/EnglandLobster/sony-lut-camera/releases/latest)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 [![Platform: Sony PMCA](https://img.shields.io/badge/platform-Sony%20PMCA-black)](docs/compatibility/README.md)
 
