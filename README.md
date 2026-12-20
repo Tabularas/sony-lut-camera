@@ -1,6 +1,6 @@
 > **English build (this fork):** English interface by default with a language choice on the first start,
 > a Lightroom/Photoshop XMP sidecar with the LUT next to every RAW in +RAW mode, and a loading card with progress.
-> Download the APK from [Releases](https://github.com/Tabularas/sony-lut-camera/releases/latest) ·
+> Download the APK from [Releases](https://github.com/Tabularas/sony-lut-camera/releases) ·
 > [English README](README_EN.md) · [User guide](docs/USER_GUIDE_EN.md) · Original project: [EnglandLobster/sony-lut-camera](https://github.com/EnglandLobster/sony-lut-camera)
 
 <div align="center">
@@ -15,7 +15,7 @@
 
 **24 款 Sony 机型实测可用**：α7 / α7 II 系列、A5000–A6500、RX100 III–V、RX10 II / III、RX1R II、HX / WX。[查看支持机型](#支持机型)
 
-[![最新正式版](https://img.shields.io/github/v/release/EnglandLobster/sony-lut-camera?label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88&color=d4a24c)](https://github.com/EnglandLobster/sony-lut-camera/releases/latest)
+[![最新正式版](https://img.shields.io/github/v/release/EnglandLobster/sony-lut-camera?label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88&color=d4a24c)](https://github.com/EnglandLobster/sony-lut-camera/releases)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 [![Platform: Sony PMCA](https://img.shields.io/badge/platform-Sony%20PMCA-black)](docs/compatibility/README.md)
 
