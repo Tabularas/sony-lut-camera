@@ -105,7 +105,7 @@ To return to Sony's own shooting screen, press MENU to go back to the LUT librar
 
 ### Interface language / 语言
 
-This English branch starts in English when no language has been chosen yet (upstream starts in Simplified Chinese; the default is `I18n.DEFAULT` in `android/ui/I18n.java`). In the LUT library press **MENU**: the first row of the app settings is **Language / 语言** (shown as **语言 / Language** while Chinese is on). Press the center button to switch between **中文** and **English**. The current screen updates at once, and live view, the gallery and every message after that use the new language, with no restart. The choice is stored on the camera and used the next time you open the app. LUT names and file names are shown as they are and never translated.
+On the first start with a card, the app asks for the language: **English** or **简体中文**, each shown in its own language. The choice is saved on the card as `SONYLUT/LANGUAGE.INI`, so a new or formatted card asks again. Until you choose, this branch shows English (`I18n.DEFAULT` in `android/ui/I18n.java`; upstream uses Simplified Chinese). In the LUT library press **MENU**: the first row of the app settings is **Language / 语言** (shown as **语言 / Language** while Chinese is on). Press the center button to switch between **中文** and **English**. The current screen updates at once, and live view, the gallery and every message after that use the new language, with no restart. The choice is stored on the camera and used the next time you open the app. LUT names and file names are shown as they are and never translated.
 
 ## Importing your own LUTs
 

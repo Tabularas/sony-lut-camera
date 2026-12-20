@@ -79,7 +79,7 @@ After installing:
 
 1. Unplug the USB cable.
 2. On the camera open `MENU → Application → Application List → LUT Camera`.
-3. The first launch adds the preinstalled LUTs to the SD card; wait for the LUT list to appear.
+3. The first launch adds the preinstalled LUTs to the SD card, then asks for the language (**English** or **简体中文**): choose with Up / Down and press the center button. The choice is saved on the card (`SONYLUT/LANGUAGE.INI`), so you are asked again only with a new or formatted card; change it any time under MENU → **Language / 语言**.
 4. If you see names such as **Fuji C200**, a reference photo on the right, and Up / Down moves through the list, the install and first launch are done.
 
 ![The LUT library home screen of LUT Camera in English](images/lut-library-en.png)
