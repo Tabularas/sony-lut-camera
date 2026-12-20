@@ -20,9 +20,13 @@ final class I18n {
     private static volatile boolean english;
     private I18n(){}
 
-    /** Stored value → language: only "en" selects English; anything else,
-     * including no saved choice, is Chinese (owner default). */
-    static String decode(String value){return EN.equals(value)?EN:ZH;}
+    /** Language when nothing (or nothing valid) was saved. Upstream uses
+     * Chinese (owner default); this English build starts in English. The
+     * MENU → Language / 语言 row still switches both ways. */
+    static final String DEFAULT=EN;
+    /** Stored value → language: "zh" and "en" select themselves; anything
+     * else, including no saved choice, is DEFAULT. */
+    static String decode(String value){return ZH.equals(value)?ZH:EN.equals(value)?EN:DEFAULT;}
     static void use(String value){english=EN.equals(decode(value));}
     static String current(){return english?EN:ZH;}
     static boolean english(){return english;}

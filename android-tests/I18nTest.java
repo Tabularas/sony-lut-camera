@@ -26,18 +26,22 @@ public final class I18nTest {
             english();
             settingsRow();
         }finally{I18n.use(I18n.ZH);}
-        System.out.println("PASS_I18N default zh, stored value, switch both ways, "+I18n.PAIRS.length/2+" entries: unique, non-empty, placeholders/line breaks match, no CJK in English; bilingual Language row first in MENU");
+        System.out.println("PASS_I18N default "+I18n.DEFAULT+", stored value, switch both ways, "+I18n.PAIRS.length/2+" entries: unique, non-empty, placeholders/line breaks match, no CJK in English; bilingual Language row first in MENU");
     }
 
     private static void defaults(){
+        boolean en=I18n.EN.equals(I18n.DEFAULT);
+        require(en||I18n.ZH.equals(I18n.DEFAULT),"DEFAULT is zh or en");
         I18n.use(null);
-        require(I18n.ZH.equals(I18n.current())&&!I18n.english(),"no saved choice → Chinese");
-        for(String stored:new String[]{null,"","zh","ZH","EN","english","en-US","fr"})
-            require(I18n.ZH.equals(I18n.decode(stored)),"only \"en\" selects English: "+stored);
-        require(I18n.EN.equals(I18n.decode("en")),"en decodes to English");
-        require(I18n.EN.equals(I18n.next(I18n.ZH))&&I18n.ZH.equals(I18n.next(I18n.EN))&&I18n.EN.equals(I18n.next(null)),"next() toggles");
+        require(I18n.DEFAULT.equals(I18n.current())&&I18n.english()==en,"no saved choice → DEFAULT");
+        for(String stored:new String[]{null,"","ZH","EN","english","en-US","fr"})
+            require(I18n.DEFAULT.equals(I18n.decode(stored)),"unknown value decodes to DEFAULT: "+stored);
+        require(I18n.EN.equals(I18n.decode("en"))&&I18n.ZH.equals(I18n.decode("zh")),"en / zh decode to themselves");
+        require(I18n.EN.equals(I18n.next(I18n.ZH))&&I18n.ZH.equals(I18n.next(I18n.EN)),"next() toggles");
+        require((en?I18n.ZH:I18n.EN).equals(I18n.next(null)),"next(no choice) leaves DEFAULT");
         I18n.use("en");require(I18n.english()&&I18n.EN.equals(I18n.current()),"use(en)");
-        I18n.use("garbage");require(!I18n.english(),"unknown value falls back to Chinese");
+        I18n.use("zh");require(!I18n.english()&&I18n.ZH.equals(I18n.current()),"use(zh)");
+        I18n.use("garbage");require(I18n.english()==en,"unknown value falls back to DEFAULT");
         require(I18n.OPTIONS.length()>0&&I18n.OPTION_KEY.length()>0&&I18n.EXTRA.length()>0,"preference and extra names");
     }
 

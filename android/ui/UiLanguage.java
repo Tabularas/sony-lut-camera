@@ -6,10 +6,10 @@ import android.content.Context;
  * SharedPreferences only, no Configuration or Locale change, no restart). */
 final class UiLanguage {
     private UiLanguage(){}
-    /** The saved language, Chinese when nothing was saved or it cannot be read. */
+    /** The saved language, I18n.DEFAULT when nothing was saved or it cannot be read. */
     static String load(Context context){
         try{return I18n.decode(context.getSharedPreferences(I18n.OPTIONS,0).getString(I18n.OPTION_KEY,null));}
-        catch(RuntimeException error){android.util.Log.w("LutUI","ui_language_unreadable",error);return I18n.ZH;}
+        catch(RuntimeException error){android.util.Log.w("LutUI","ui_language_unreadable",error);return I18n.DEFAULT;}
     }
     static boolean save(Context context,String value){
         return context.getSharedPreferences(I18n.OPTIONS,0).edit().putString(I18n.OPTION_KEY,I18n.decode(value)).commit();
