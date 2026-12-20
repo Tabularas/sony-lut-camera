@@ -124,6 +124,16 @@ Half-press to focus, then press fully to shoot. The camera focuses directly on a
 
 **From 0.11.1**, bodies with a save-complete notice (such as the A6300 and A6500) can shoot again as soon as the LUT photo is out in LUT only and +RAW; the card write finishes in the background and **Writing** shows at the top right. If you press PLAY or MENU while it is writing, the gallery or the LUT library opens once the write is done; keep the camera on meanwhile. Bodies without that notice (A7, A6000 and others) still waited for each write in 0.11.1; **from 0.12.0** they can also shoot again once the LUT photo is out, and a photo the app cannot recognize 4 s after saving is handed to the camera: it does not appear in the app's gallery, but it is in the camera's own playback. +Original still waits for each photo, and also hands over the original or the LUT photo when it cannot recognize it in time.
 
+### The LUT on the RAW in Lightroom and Photoshop
+
+With **+RAW**, every photo also gets a small **sidecar** with the same number, for example `DSC00512.XMP` beside `DSC00512.ARW` (100–250 KB). It holds the LUT you shot with as an Adobe Camera Raw profile, over the body's **Camera Standard** profile, so the RAW opens with the same look applied, and you can still change it, lower it with the profile **Amount** slider (0–200%) or switch it off.
+
+- **Lightroom Classic** reads the sidecar when you import the card. For photos already in the catalog, choose *Metadata → Read Metadata from Files*.
+- **Photoshop** opens the ARW in Camera Raw, which reads the same sidecar.
+- To have the LUTs in the profile browser for other photos too, import `SONYLUT/LOOKS/PROFILES/*.XMP` once (Lightroom Classic: *File → Import Develop Profiles and Presets*); they appear in the group **LUT Camera**.
+
+The colors are close to the in-camera LUT photo but not identical: in camera the LUT is applied to Sony's own JPEG rendering, in Lightroom to Adobe's rendering of the RAW. LUTs larger than 32³ are sampled onto 32³, the largest table Camera Raw's own *Create Profile* writes. The sidecar is written after the photo is safely saved; deleting the photo in the app's gallery deletes its sidecar too.
+
 ### Image Size & Quality
 
 From beta.4, in the LUT library press **MENU → App Settings → Image Size & Quality**. Select **Aspect Ratio**, **Image Size** or **JPEG Quality**, press the center button to open the choices, and press it again to confirm. MENU goes back. The menu shows only what the body supports. L / M / S are the body's own pixel sizes; your choice is remembered and the live view bar shows the actual size.
